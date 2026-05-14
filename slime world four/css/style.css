@@ -1,0 +1,356 @@
+:root {
+    --main-color: aqua;
+    --secendrey-color: blue;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: all 0.3s;
+    list-style: none;
+    scroll-behavior: smooth;
+    text-transform: capitalize;
+}
+
+.container {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+::-webkit-scrollbar {
+    width: 15px;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--main-color);
+    border-radius: 10px;
+}
+
+
+header {
+    box-shadow: 0 3px 5px gainsboro;
+}
+
+nav {
+    width: 100%;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: var(--main-color);
+    background: linear-gradient(90deg, var(--main-color) 0, rgb(0, 76, 255) 80%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+nav ul {
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+nav div i {
+    margin-right: 15px;
+}
+@media(max-width:800px){
+    nav h2{
+        font-size: 20px !important;
+    }
+    .login{
+        display: none;
+    }
+
+}
+
+.Home {
+    width: 100%;
+    height: calc(100vh - 57px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+
+}
+
+.Home .text {
+    width: 40%;
+    text-align: left;
+}
+
+.Home h1 {
+    color: var(--main-color);
+    font-size: 60px;
+    background: linear-gradient(90deg, var(--main-color) 0, rgb(0, 76, 255) 80%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.Home P {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.Home a {
+    padding: 10px 35px;
+    background: linear-gradient(90deg, var(--main-color) 0, rgb(0, 123, 255) 80%);
+    color: azure;
+    border-radius: 50px;
+    margin-top: 30px;
+    display: block;
+    width: fit-content;
+    font-size: 20px;
+}
+
+.Home .image {
+    width: 40%;
+}
+
+.Home img {
+    width: 100%;
+}
+@media(max-width:800px){
+    .Home{
+        flex-direction:column-reverse;
+        justify-content: center;
+    }
+    .Home .text{
+        width: 75%;
+        text-align: center;
+    }
+    .Home .image {
+    width: 60%;
+    }
+    .Home a{
+        margin: 20px auto;
+    }
+
+}
+
+.shop {
+    margin-top: 80px;
+    text-align: center;
+
+}
+
+h2:not(footer h2) {
+    color: var(--main-color);
+    font-size: 50px;
+    background: linear-gradient(90deg, var(--main-color) 0, rgb(0, 76, 255) 80%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+
+}
+.shop .cards{
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-wrap: wrap;
+width: 100%;
+margin-top: 50px;
+}
+.shop .cards .card{
+    width: 23%;
+    height: 370px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow:0 0 10px rgb(201, 201, 201) ;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.shop .card img{
+    width: 100px;
+    margin-bottom: 20px;
+}
+.shop .card *{
+    margin: 0 auto 15px ;
+    display: block;
+
+}
+.shop .card button{
+    padding: 10px 30px ;
+    background-color: rgb(61, 210, 255);
+    border: none;
+    color: white;
+    cursor: pointer;
+    
+} 
+@media(max-width:900px){
+    .shop .cards .card{
+        width: 45%;
+    }
+}
+@media(max-width:700px){
+    .shop .card{
+        justify-content: center;
+    }
+    .shop .cards .card{
+        width: 90%;
+    }
+}
+.about{
+    margin-top: 80px;
+    text-align: center;
+}
+.about .viewer{
+    width: 50%;
+    height: 600px;
+    border-radius: 10px ;
+    margin: 50px auto  20px ;
+    box-shadow: 0 0 10px var(--main-color);
+    background-image: url(../images/about-2.jpg);
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: overlay;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+ .viewer p{
+    color: rgb(231, 231, 235);
+    font-size: 22px;
+    width: 70%;
+    line-height: 1.6;
+ }
+ .gallary{
+    width: 50%;
+    margin: auto;
+    display: flex;
+    align-items:stretch ;
+    justify-content: space-between;
+ }
+ .gallary img{
+    width: 22%;
+    border: 1px solid gray;
+    border-radius:7px ;
+    cursor: pointer;
+    
+ } 
+ .gallary img:hover{
+    box-shadow: 0 0 10px aqua;
+ }
+ @media (max-width:850px){
+    .about .viewer{
+        width: 100%;
+    }
+    .gallary{
+        width: 100%;
+
+    }
+ }
+footer{
+    width: 100%;
+  
+    margin-top: 80px;
+    padding: 50px 20px;
+} 
+footer h2 {
+    color:black;
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+    
+}
+footer form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ 
+}
+footer input{
+padding: 10px 20px ;
+border-radius: 10px;
+border: none ;
+outline: none;
+margin-bottom: 20px;
+
+}
+footer .login{
+    background-color: rgb(0, 0, 103);
+    color: white;
+    font-size: larger;
+
+}
+@media (max-width:850px) {
+    footer h2{
+        font-size: 35px;
+
+    }
+}
+
+
+ .logo {
+  transform: scale(0.5); 
+}
+.logo img {
+  width: 150px; 
+  height: auto;
+}
+
+.importantthing{
+width: 100%;
+height: 400px;
+background: linear-gradient(gray , rgb(124, 124, 207),blue,aqua,gray);
+border-radius: 10%;
+margin: auto;
+
+}
+
+body{
+    background-color: rgb(245, 163, 82);
+}
+
+.meaning{
+    font-size: x-large;
+    font-family: sans-serif ;
+    color: black
+
+}
+
+
+.descripation{
+      transform: scale(0.6); 
+}
+
+.descripation img {
+  width: 200px; 
+  height: auto;
+  left: 900px;
+  top: -250px;
+  position: absolute;
+}
+
+.decone{
+    transform: scale(1);   
+}
+
+.decone img{
+    width: 200px; 
+  height: auto;
+  left: 1200px;
+  top: -300px;
+  position: absolute;  
+}
+
+.sara{
+   transform: scale(1.2);   
+}
+.sara img{
+    width: 200px; 
+  height: auto;
+  left: 700px;
+  top: 100px;
+  position: absolute;     
+}
